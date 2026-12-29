@@ -1,0 +1,16 @@
+# Should the row of checks ever break off (each starts the next: status.yml), this begins it anew, whenever GitHub comes round
+# to it. A file of its own, because GitHub turns off a file with a schedule after 60 days without a commit.
+name: Again
+on:
+  schedule:
+    - cron: "23 * * * *"
+permissions: {}
+jobs:
+  again:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow run status.yml --ref main
+        env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
