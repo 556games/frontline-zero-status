@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Status — Frontline Zero</title>
+  <meta name="description" content="Is Frontline Zero up right now: multiplayer, login, player profiles, the website and downloads.">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- only this folder's own files, nothing written into the page, nothing sent anywhere -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="stylesheet" href="page.css">
+  <script type="module" src="page.js"></script>
+</head>
+<body>
+  <div class="top"><div class="wrap">
+    <a class="logo" href="https://www.frontlinezero.com/">FRONTLINE<i>/</i>ZERO</a>
+    <nav><a href="https://www.frontlinezero.com/support">Support</a></nav>
+  </div></div>
+
+  <main class="wrap">
+    <header class="doc" aria-live="polite">
+      <div class="kicker">Status</div>
+      <h1 id="headline">Looking…</h1>
+      <p class="more" id="more"></p>
+      <p class="meta" id="stamp"></p>
+      <noscript><p class="more">This page needs JavaScript to show what the last check found.</p></noscript>
+    </header>
+    <section class="services" id="services" aria-label="Services"></section>
+    <section class="card"><h2>Planned maintenance</h2><div id="plans"></div></section>
+    <section class="card"><h2>Known problems</h2><div id="problems"></div></section>
+  </main>
+
+  <footer><div class="wrap">
+    <p>Checked about every 10 minutes, from one place. A short outage, or one only where you are, may not show here. This page is hosted apart from the game's own servers.</p>
+    <p>Something is wrong and it isn't here? Write to <a href="mailto:support@556games.com">support@556games.com</a>.</p>
+  </div></footer>
+
+</body>
+</html>

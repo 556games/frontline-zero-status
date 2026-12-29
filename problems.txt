@@ -1,0 +1,4 @@
+# Known problems, shown on status.frontlinezero.com. One line each, for players to read.
+# Put the day in front (it is shown as "since"), or leave it out:
+#   2026-12-29 Saved games can take a few minutes to appear on another device.
+# Fixed? Delete the line. Lines that begin with # are not shown.

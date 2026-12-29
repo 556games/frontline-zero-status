@@ -1,0 +1,58 @@
+/* The fonts: SIL Open Font License (fonts/*-OFL.txt). Everything the page needs lies beside it: nothing comes from what it
+   watches. */
+@font-face { font-family: "Saira Stencil One"; font-display: swap; src: url(fonts/SairaStencilOne.woff2) format("woff2"); }
+@font-face { font-family: "Chakra Petch"; font-weight: 600; font-display: swap; src: url(fonts/ChakraPetch-SemiBold.woff2) format("woff2"); }
+@font-face { font-family: "Chakra Petch"; font-weight: 700; font-display: swap; src: url(fonts/ChakraPetch-Bold.woff2) format("woff2"); }
+@font-face { font-family: "IBM Plex Sans Condensed"; font-weight: 500; font-display: swap; src: url(fonts/IBMPlexSansCondensed-Medium.woff2) format("woff2"); }
+@font-face { font-family: "IBM Plex Sans Condensed"; font-weight: 600; font-display: swap; src: url(fonts/IBMPlexSansCondensed-SemiBold.woff2) format("woff2"); }
+:root { --bg: #0b0d10; --panel: #15191e; --line: #2a3037; --paint: #d6cfbc; --text: #c4ccd6; --dim: #8e98a4; --amber: #ffb23e; --green: #8fd18a; --red: #ff7a6b; }
+* { box-sizing: border-box; }
+html { background: var(--bg); color: var(--text); font: 500 18px/1.5 "IBM Plex Sans Condensed", system-ui, sans-serif; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; }
+a { color: var(--amber); }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.top { border-bottom: 1px solid var(--line); padding: 18px 0; }
+.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.logo { font: 400 22px "Saira Stencil One", sans-serif; color: var(--paint); letter-spacing: .05em; text-decoration: none; }
+.logo i { font-style: normal; color: var(--amber); }
+.top nav { font: 700 14px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.top nav a { color: var(--text); text-decoration: none; }
+header.doc { padding: 40px 0 10px; }
+.kicker { font: 700 15px/1.2 "Chakra Petch", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--amber); }
+h1, h2, h3 { font-family: "Chakra Petch", system-ui, sans-serif; font-weight: 700; line-height: 1.12; color: var(--paint); letter-spacing: .04em; margin: 0; }
+h1 { font-size: clamp(29px, 4.6vw, 46px); margin-top: 10px; letter-spacing: .02em; text-wrap: balance; }
+h2 { font-size: 24px; margin-bottom: 14px; }
+h3 { font-size: 20px; }
+p { margin: 0; }
+.more { margin-top: 12px; font-size: 20px; }
+.meta { color: var(--dim); font-size: 16px; margin-top: 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); padding: 22px 24px; margin: 18px 0; }
+.services { display: grid; gap: 12px; margin: 18px 0; }
+.service { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--tone); padding: 16px 20px; margin: 0;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 18px; align-items: start; }
+.service p { grid-column: 1; }
+.state { grid-column: 2; grid-row: 1 / span 2; text-align: right; }
+.state b { display: block; font: 700 20px/1.12 "Chakra Petch", sans-serif; letter-spacing: .02em; color: var(--tone); }
+.state small { color: var(--dim); font-size: 15px; }
+.parts { grid-column: 1 / -1; list-style: none; margin: 12px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line);
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 4px 28px; font-size: 16px; }
+.parts li { display: flex; justify-content: space-between; gap: 12px; }
+.parts b { font-weight: 600; color: var(--tone); }
+.up { --tone: var(--green); } .down, .part { --tone: var(--red); } .maintenance { --tone: var(--amber); } .unknown { --tone: var(--dim); }
+h1.down { color: var(--red); } h1.maintenance { color: var(--amber); }
+.item { background: #0e1115; border: 1px solid var(--line); border-left: 4px solid var(--amber); padding: 12px 14px; margin-top: 10px; }
+.item b { display: block; font-weight: 600; color: var(--paint); overflow-wrap: anywhere; }
+.item small { color: var(--dim); font-size: 15px; }
+.note { color: var(--dim); font-size: 16px; }
+.item + .note { margin-top: 10px; }
+footer { margin-top: 48px; border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--dim); font-size: 15px; }
+footer p + p { margin-top: 8px; }
+@media (max-width: 700px) {
+  .wrap { padding: 0 16px; }
+  header.doc { padding-top: 28px; }
+  .card, .service { padding: 16px; }
+  .parts { grid-template-columns: minmax(0, 1fr); }
+  /* what it is runs under the name and the state, over the whole width */
+  .service p { grid-column: 1 / -1; margin-top: 4px; }
+  .state { grid-row: 1; }
+}
